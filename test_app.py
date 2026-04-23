@@ -1,4 +1,3 @@
-cat > test_app.py << 'EOF'
 import pytest
 from app import add
 
@@ -14,4 +13,3 @@ def test_add_float():
 def test_add_invalid():
     with pytest.raises(ValueError):
         add("2", 3)
-EOF
